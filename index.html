@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Personal portfolio website showcasing Lily's skills, interests, projects, and creative progress."
+  >
+
+  <title>Lily | Personal Portfolio</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<div id="imageViewer" class="image-viewer">
+  <button id="closeImageViewer" class="close-image-viewer">
+    ×
+  </button>
+
+  <img id="fullScreenImage" src="" alt="Full-size project image">
+</div>
+
+<body>
+
+  <div class="website-frame">
+
+
+    <header class="site-header" id="home">
+
+      <div class="banner-area">
+        <img
+          id="bannerImage"
+          src="header-background-light.png"
+          alt="bnuuy"
+        >
+      </div>
+
+
+      <div class="profile-info">
+
+
+    <div class="name-area">
+        <h1>Kohinore Lily Concepcion</h1>
+
+    <button
+      id="themeButton"
+      class="theme-button"
+      aria-label="Switch to dark mode"
+    >
+      <span id="themeIcon">☼</span>
+    </button>
+    </div>
+
+
+      </div>
+
+
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#works">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+    </header>
+
+    <main>
+
+
+      <section class="intro-section">
+        <h2>Welcome to My Portfolio</h2>
+
+        <p>
+          Hello! I am a student interested in creativity, digital design,
+          programming, and learning new skills. This website contains
+          information about me, my abilities, my projects, and my progress.
+        </p>
+
+        <a class="main-button" href="#about">
+          Learn More About Me
+        </a>
+      </section>
+
+      <!-- About Me -->
+      <section id="about">
+        <h2>About Me</h2>
+
+        <p>
+          Hello, my name is Lily. I am currently a student taking Bachelor of
+          Science in Entertainment and Multimedia Computing. I enjoy
+          exploring how creativity and technology can be combined to create
+          interactive and engaging experiences.
+        </p>
+
+        <p>
+          I am currently developing my skills in C#, Unity3D, game mechanics,
+          web development, digital design, as well as digital art. Although I am still learning
+          and gaining experience, I am motivated to improve, create meaningful
+          projects, and continue growing as a future creative technology
+          professional.
+        </p>
+
+        <h3>My Interests</h3>
+
+        <ul>
+          <li>Digital art and creative design</li>
+          <li>Game design and development</li>
+          <li>Illustration and visual storytelling</li>
+          <li>Learning new technologies</li>
+        </ul>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+
+          <article class="skill-card">
+            <h3>HTML</h3>
+            <p>
+              Creating the structure and content of websites.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3>CSS</h3>
+            <p>
+              Designing layouts, spacing, and responsive pages.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3>JavaScript</h3>
+            <p>
+              Adding interactions and useful functions to websites.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3>Creativity</h3>
+            <p>
+              Developing original concepts and visual ideas.
+            </p>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="works">
+        <h2>Projects and Progress</h2>
+
+        <p>
+          I am still building my experience, so this section focuses on my projects, school activities, and skills that I am currently developing.
+        </p>
+
+        <div class="works-container">
+
+          <article class="work-card">
+            <span>01</span>
+            <h3>Personal Website</h3>
+            <p>
+              A portfolio website created using HTML, CSS, and JavaScript. (You are here)
+            </p>
+          </article>
+
+          <article
+            class="work-card clickable-card"
+            id="creativeProjectsCard"
+            >
+         <span>02</span>
+
+            <h3>Creative Projects</h3>
+            <p>
+                Visual designs, illustrations, and other creative works.
+             </p>
+
+            <button class="view-gallery-button">
+            View Gallery
+            </button>
+        </article>
+
+
+          <article class="work-card">
+            <span>03</span>
+            <h3>Game Development</h3>
+            <p>
+              To be added
+            </p>
+          </article>
+
+        </div>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+
+        <article class="education-card">
+
+          <h3>Maximo Estrella Elementary School</h3>
+          <p>2013 – 2020</p>
+
+          <h3>Makati High School</h3>
+          <p>2020 – 2023</p>
+
+          <h3>St. Anthony of Makati Montessori Inc.</h3>
+          <p>2023 – 2024</p>
+
+          <h3>Concordia College Inc.</h3>
+          <p>2024 – 2026</p>
+
+          <h3>CIIT College of Innovation and Integrated Technology</h3>
+          <p>Bachelor of Science in Entertainment and Multimedia Computing</p>
+          <p>2026 – Present</p>
+
+        </article>
+      </section>
+
+      <section id="contact">
+        <h2>Contact Me</h2>
+
+        <p>
+          If you would like to contact me, you can reach me through the links
+          below.
+        </p>
+
+        <p>
+          Email:
+          <a href="mailto:kohinorelily@gmail.com">
+            kohinorelily@gmail.com
+          </a>
+        </p>
+
+        <p>
+          Facebook:
+          <a
+            href="https://www.facebook.com/lily.concepcion.869972"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Lily Concepcion
+          </a>
+        </p>
+
+        <p>
+          Instagram:
+          <a
+            href="https://www.instagram.com/k0hinoir"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            @kohinoir
+          </a>
+        </p>
+
+        <p>
+          Discord:
+          <a
+            href="https://discordapp.com/users/1206461133905723477"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            @throaway8394
+          </a>
+        </p>
+        
+    </main>
+<div
+  id="galleryModal"
+  class="gallery-modal"
+  aria-hidden="true"
+>
+  <div class="gallery-content">
+
+    <button
+      id="closeGallery"
+      class="close-gallery"
+      aria-label="Close gallery"
+    >
+      ×
+    </button>
+
+    <h2>Creative Projects Gallery</h2>
+
+    <div class="gallery-grid">
+      <img
+        src="creative-project-1.png">
+
+      <img
+        src="creative-project-2.png">
+
+      <img
+        src="creative-project-3.png">
+
+      <img
+        src="creative-project-4.png">
+    </div>
+
+  </div>
+</div>
+
+    <footer>
+      <p>© 2026 Kohinore Lily Concepcion. All rights reserved.</p>
+      <p>Last updated: November 2026</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
