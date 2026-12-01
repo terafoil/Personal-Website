@@ -18,7 +18,6 @@ document.addEventListener("DOMContentLoaded", function () {
     document.querySelector(".view-gallery-button");
 
 
-  // Loading screen
   window.addEventListener("load", function () {
     setTimeout(function () {
       if (loadingScreen) {
@@ -28,7 +27,6 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
 
-  // Dark mode and PNG banner switching
   if (themeButton && themeIcon && bannerImage) {
     themeButton.addEventListener("click", function () {
       document.body.classList.toggle("dark-mode");
